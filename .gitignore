@@ -1,0 +1,27 @@
+# Kaggle data (too large for GitHub; download from the competition page)
+train.parquet
+test.parquet
+example_submission.csv
+
+# Rebuilt by the notebooks
+*.parquet
+*.joblib
+*.pkl
+churn_cv_selection_results/rolling_oof.csv
+**/cache/
+
+# Scratch and system files
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+Untitled*.ipynb
+*_quick/
+_quick*.ipynb
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+churn_baseline_output/training_features.csv
+partner_kit/churn_features_cache.parquet
