@@ -1,0 +1,11 @@
+file,official_metric,kaggle_score,notes
+submission_baseline.csv,,,
+submission_add_action_recency.csv,,,
+submission_selected.csv,,,
+submission_add_last_session.csv,,,
+submission_add_recency_and_session.csv,,,
+submission_add_subscription.csv,,,
+submission_add_regularity.csv,,,
+submission_add_very_recent.csv,,,
+submission_all_additions.csv,,,
+submission_core_plus_changes.csv,,,
