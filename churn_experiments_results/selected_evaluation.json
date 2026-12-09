@@ -1,0 +1,14 @@
+{
+  "model": "hgb_tuned_07",
+  "threshold": 0.12927325366171005,
+  "f1": 0.1592505854800937,
+  "precision": 0.12056737588652482,
+  "recall": 0.23448275862068965,
+  "accuracy": 0.882333661094723,
+  "balanced_accuracy": 0.5745710420770345,
+  "roc_auc_binary": 0.5745710420770345,
+  "roc_auc_probability": 0.6821297197237582,
+  "average_precision": 0.09830435506185067,
+  "log_loss": 0.18477379969620936,
+  "predicted_churn_rate": 0.09242871189773845
+}
