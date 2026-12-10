@@ -1,9 +1,0 @@
-file,threshold,rows,predicted_churners
-submission_hgb_step1.csv,0.1363933242438615,2904,720
-submission_hgb_step10.csv,0.1375871702060164,2904,584
-submission_hgb_step5.csv,0.12334353697728756,2904,691
-submission_hgb_tuned_07.csv,0.12927325366171005,2904,627
-submission_lightgbm_01.csv,0.17407697955003326,2904,407
-submission_xgboost_01.csv,0.1837865561246872,2904,346
-submission_blend.csv,0.11414110179196352,2904,798
-submission_selected.csv,0.12927325366171005,2904,627
